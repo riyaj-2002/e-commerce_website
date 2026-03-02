@@ -80,6 +80,4 @@ Automated deployment of a **highly available web application** for the Antique C
 
 Remote backend is configured with **Amazon S3** for storing the Terraform state.  
 Team members can safely work together without overwriting each other's changes.
-   
-5. 
-4. 
+
